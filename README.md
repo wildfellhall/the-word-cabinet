@@ -2,7 +2,3 @@
 - Drag words onto the paper; click a tile for its meaning.
 - Common connectors, fresh assortments, undo, and keyboard arrangement.
 - Browser autosave, a poem collection, and text export.
-- Rose linen, floral lace, cream paper, and sculpted metal, rendered with CSS, OGL, and Three.js.
-- Run `npm install` and `npm run dev`; preview at `http://127.0.0.1:5177`.
-- Check with `npm test`, `npm run test:e2e`, and `npm run build`.
-- Install the browser for end-to-end tests with `npx playwright install chromium`.
